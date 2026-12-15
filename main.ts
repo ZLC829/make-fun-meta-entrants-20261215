@@ -3,6 +3,7 @@
 // and writes it deterministically to /output/BOUNTY.json when /output
 // exists, otherwise to ./out/BOUNTY.json next to this file.
 // Uses only node:fs. No network, no randomness, no timestamps.
+// Round 8 resubmission naming all three bounties.
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
